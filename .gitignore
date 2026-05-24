@@ -1,7 +1,7 @@
 /backend/node_modules
-leaderboard-frontend/node_modules
-/leaderboard-frontend/dist
-/leaderboard-frontend/public
-/leaderboard-frontend/.env
-/leaderboard-frontend/.gitignore
-/leaderboard-frontend/.vscode
+/leaderboad-frontend/node_modules
+/leaderboad-frontend/dist
+/leaderboad-frontend/public
+/leaderboad-frontend/.env
+/leaderboad-frontend/.gitignore
+/leaderboad-frontend/.vscode
